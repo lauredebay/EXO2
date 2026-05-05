@@ -1,0 +1,17 @@
+# Generated from environment.yml 
+
+# Python version in environment.yml 
+
+#conda create -- file requirements.txt python=3
+
+# conda activate ESTPdata
+ 
+streamlit
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+plotly
+openpyxl
+ 
